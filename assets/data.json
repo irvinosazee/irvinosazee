@@ -1,9 +1,14 @@
 {
-  "total": 6132,
-  "activeDays": 265,
+  "total": 6173,
+  "activeDays": 267,
   "longestStreak": 47,
-  "shipped": 30,
+  "shipped": 31,
   "dailies": [
+    {
+      "slug": "sabiclips",
+      "name": "SabiClips",
+      "cover": "https://utfs.io/f/FjrylqusFJ8WbeuMumt5aPW6TGjpXU7cQmVkHBfziAv9KuDy"
+    },
     {
       "slug": "brand-bible",
       "name": "Brand Bible",
@@ -28,11 +33,6 @@
       "slug": "heartrank",
       "name": "HeartRank",
       "cover": "https://utfs.io/f/FjrylqusFJ8WGmPaRhg5UJI2CxEciBrHq76pYsFGwMgPdy1Q"
-    },
-    {
-      "slug": "vuna-calc",
-      "name": "VUNA-Calc",
-      "cover": "https://utfs.io/f/FjrylqusFJ8WvkgTCMoRFxmVEaPrKTgNq0OkjW3ZlCszi76y"
     }
   ],
   "posterCovers": {
